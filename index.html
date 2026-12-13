@@ -1,83 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Olha | Data Analyst Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kanishevska-Yurkovska Olha, aspiring Data Analyst.">
+  <title>Kanishevska-Yurkovska Olha | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <header>
-        <nav>
-            <a class="logo" href="#">OLHA.</a>
-            <div class="nav-links">
-                <a href="#projects">Projects</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Back to top">KO<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
 
-    <main>
-        <section class="hero">
-            <p class="eyebrow">DATA ANALYST PORTFOLIO</p>
-            <h1>Turning data<br>into decisions.</h1>
-            <p class="intro">
-                Exploring data, finding patterns and turning
-                information into meaningful insights.
-            </p>
-            <a class="main-button" href="#projects">Explore my work</a>
-        </section>
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> DATA ANALYST PORTFOLIO</p>
+        <h1>Kanishevska-<br>Yurkovska <em>Olha</em></h1>
+        <p class="hero-role">Aspiring Data Analyst</p>
+        <p class="hero-lead">Exploring Data. Discovering Insights.</p>
+        <p class="hero-description">
+          I’m passionate about exploring data, identifying meaningful patterns and transforming information into clear, insightful visualizations.
+        </p>
+        <p class="hero-education">Information Systems and Technologies student at Igor Sikorsky Kyiv Polytechnic Institute (KPI).</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Explore My Work <span>↘</span></a>
+        </div>
+        <div class="hero-note">
+          <span class="note-dot"></span>
+          <span>Curious mind. Analytical approach.</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="assets/images/portrait.jpg" alt="Portrait of Olha">
+        </div>
+        <div class="photo-caption">
+          <span>BASED IN UKRAINE</span>
+          <span>OPEN TO NEW IDEAS ↗</span>
+        </div>
+        <span class="decorative-star" aria-hidden="true">✳</span>
+      </div>
+      <div class="hero-index">01 / 04</div>
+    </section>
 
-        <section id="projects">
-            <p class="eyebrow">MY WORK</p>
-            <h2>Selected Projects</h2>
+    <section class="projects section-shell" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A SELECTION OF MY WORK</p>
+          <h2>Selected <em>projects.</em></h2>
+        </div>
+        <p class="section-intro">A growing collection of analytical projects and practical work.</p>
+      </div>
 
-            <div class="projects-grid">
-                <article class="project">
-                    <div class="project-image">01</div>
-                    <h3>HR & Compensation Analytics</h3>
-                    <p>Workforce overview, compensation and employee insights.</p>
-                    <span>Power BI · Data Visualization</span>
-                </article>
+      <a class="project-card project-card-featured" href="hr-compensation-analytics.html">
+        <div class="project-preview">
+          <div class="preview-topline"><span>HR ANALYTICS</span><span>01 — POWER BI</span></div>
+          <div class="preview-title">People<br><em>& performance</em></div>
+          <div class="preview-chart" aria-hidden="true">
+            <span style="height:36%"></span><span style="height:57%"></span>
+            <span style="height:46%"></span><span style="height:75%"></span>
+            <span style="height:63%"></span><span style="height:90%"></span>
+            <span style="height:72%"></span><span style="height:100%"></span>
+          </div>
+          <div class="preview-footer"><span>WORKFORCE OVERVIEW</span><span>↗</span></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta"><span>01</span><span>POWER BI · HR ANALYTICS</span></div>
+          <h3>HR & Compensation<br>Analytics</h3>
+          <p>An independent analysis of workforce structure, compensation patterns and employee trends using Power BI.</p>
+          <span class="project-link">VIEW PROJECT <span>↗</span></span>
+        </div>
+      </a>
 
-                <article class="project">
-                    <div class="project-image">02</div>
-                    <h3>Sales Performance</h3>
-                    <p>Sales trends, revenue analysis and business performance.</p>
-                    <span>SQL · Excel · Power BI</span>
-                </article>
+      <div class="future-note">
+        <span class="future-mark">+</span>
+        <p><strong>More projects are in progress.</strong><br>New case studies will appear here as they develop.</p>
+      </div>
+    </section>
 
-                <article class="project">
-                    <div class="project-image">03</div>
-                    <h3>Customer Analytics</h3>
-                    <p>Customer behavior, segmentation and retention.</p>
-                    <span>SQL · Data Analysis</span>
-                </article>
-            </div>
-        </section>
+    <section class="about section-shell" id="about">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BEHIND THE DATA</p>
+          <h2>A little <em>about me.</em></h2>
+        </div>
+        <p class="section-intro">A mix of analytical curiosity, discipline and interests beyond the screen.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo-wrap">
+          <img src="assets/images/bridge.jpg" alt="Olha outdoors by the river">
+          <span class="image-note">A moment away from the numbers.</span>
+        </div>
+        <div class="about-copy">
+          <p class="about-kicker">HELLO, I'M OLHA</p>
+          <h3>Curious about the stories hidden in data.</h3>
+          <p>
+            I’m an Information Systems and Technologies student at Igor Sikorsky Kyiv Polytechnic Institute (KPI), with a growing interest in data analytics. I enjoy working with numbers, exploring patterns and turning complex information into clear insights.
+          </p>
+          <p>
+            Beyond analytics, sport has always been an important part of my life. It has taught me discipline, consistency and the value of continuous improvement.
+          </p>
+        </div>
+      </div>
+    </section>
 
-        <section id="about">
-            <p class="eyebrow">A LITTLE ABOUT ME</p>
-            <h2>Curious about what data can tell us.</h2>
-            <p>
-                I am an aspiring Data Analyst interested in
-                statistics, business questions and data storytelling.
-                I enjoy turning complex information into clear insights.
-            </p>
-        </section>
+    <section class="skills section-shell" id="skills">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">TOOLS & FOUNDATIONS</p>
+          <h2>Skills in <em>progress.</em></h2>
+        </div>
+        <p class="section-intro">A transparent snapshot of the tools and strengths I bring to analytical work.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-group">
+          <span class="skill-number">01</span>
+          <h3>Excel & Google Sheets</h3>
+          <p>Spreadsheets and data organization</p>
+          <span class="skill-status">CONFIDENT</span>
+        </article>
+        <article class="skill-group">
+          <span class="skill-number">02</span>
+          <h3>SQL</h3>
+          <p>Queries and database exploration</p>
+          <span class="skill-status">DEVELOPING PRACTICAL EXPERIENCE</span>
+        </article>
+        <article class="skill-group">
+          <span class="skill-number">03</span>
+          <h3>Power BI</h3>
+          <p>Data modeling and dashboards</p>
+          <span class="skill-status">PROJECT EXPERIENCE</span>
+        </article>
+        <article class="skill-group">
+          <span class="skill-number">04</span>
+          <h3>Statistics</h3>
+          <p>Statistical thinking and analysis</p>
+          <span class="skill-status">KNOWLEDGE IN PROGRESS</span>
+        </article>
+      </div>
+      <div class="soft-skills">
+        <p class="eyebrow">HOW I WORK</p>
+        <h3>Soft <em>skills.</em></h3>
+        <div class="soft-skill-list">
+          <span>Communication</span><span>Adaptability</span><span>Discipline</span>
+          <span>Time Management</span><span>Responsibility</span><span>Teamwork</span>
+        </div>
+      </div>
+    </section>
 
-        <section id="contact">
-            <p class="eyebrow">GET IN TOUCH</p>
-            <h2>Let's connect.</h2>
-            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
-            <a href="https://github.com/" target="_blank">GitHub</a>
-        </section>
-    </main>
+    <section class="contact section-shell" id="contact">
+      <p class="eyebrow">LET’S CONNECT</p>
+      <div class="contact-row">
+        <div>
+          <h2>Let’s <em>Connect.</em></h2>
+          <p class="contact-intro">I'm always open to new opportunities, interesting projects and professional connections.</p>
+        </div>
+        <div class="contact-links">
+          <a href="https://github.com/svyatoslavivna" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+          <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kanishevskayurkovska@gmail.com">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <footer>
-        <p>© 2026 Olha · Data Analyst Portfolio</p>
-    </footer>
+  <footer class="site-footer">
+    <span>© <span id="year">2026</span> KANISHEVSKA-YURKOVSKA OLHA</span>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
 </body>
 </html>
